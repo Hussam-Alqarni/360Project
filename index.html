@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AR Museum</title>
+
+  <!-- مكتبة model-viewer -->
+  <script type="module"
+    src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 20px 0;
+    }
+
+    model-viewer {
+      width: 100%;
+      height: 80vh;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>AR Museum - Artifact</h1>
+
+  <model-viewer
+    src="models/Amphora.glb"
+    alt="Artifact"
+    auto-rotate
+    camera-controls
+    ar
+    shadow-intensity="1"
+    exposure="1">
+  </model-viewer>
+
+</body>
+</html>
